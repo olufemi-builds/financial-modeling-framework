@@ -1,4 +1,4 @@
-# financial-modeling-framework
+# Financial-Modeling-Framework
 
 A growing Excel-based financial modeling toolkit by **OlufemiO**.
 
