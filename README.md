@@ -12,6 +12,24 @@ This project is designed to evolve into a full-featured financial modeling frame
   - Return on Investment (ROI)
   - Payback Period (decimal and formatted)
 
+
+## 📊 Metrics Calculated
+
+These are the key financial metrics computed in the current version of the model:
+
+- **NPV**: `=SUMPRODUCT(C4:G4, C5:G5) + B4`
+- **IRR**: `=IRR(B4:G4)`
+- **ROI**: `=(SUM(C4:G4) + B4) / ABS(B4)`
+- **Payback Period (Decimal)**:
+```excel
+=IFERROR(
+  MATCH(TRUE, C6:G6 > 0, 0) - 1 +
+  ABS(INDEX(C6:G6, MATCH(TRUE, C6:G6 > 0, 0) - 1)) /
+  INDEX(C4:G4, MATCH(TRUE, C6:G6 > 0, 0)),
+"N/A")
+
+
+
 ## 🚀 Roadmap
 Planned enhancements include:
 - Scenario modeling sheets (Base, Best, Worst, Enhanced)
